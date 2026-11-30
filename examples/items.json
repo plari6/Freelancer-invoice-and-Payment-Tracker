@@ -1,0 +1,5 @@
+[
+  { "description": "Discovery workshop", "quantity": 1, "unitPrice": 900 },
+  { "description": "UX design", "quantity": 24, "unitPrice": 85, "unit": "h" },
+  { "description": "Stock photo licence", "quantity": 3, "unitPrice": 29.5, "taxRate": 0 }
+]
